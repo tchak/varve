@@ -1,0 +1,1 @@
+{"actor_kind":"human","ops":[{"op":"set","column":"e","path":[],"state":{"decimal":".0004096"}},"prev",{"t":0}],"origin":{"d":{"qrn":"0"}},"prev":"i00Z"}
