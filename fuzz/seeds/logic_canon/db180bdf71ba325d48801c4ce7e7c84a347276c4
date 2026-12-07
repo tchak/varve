@@ -1,0 +1,1 @@
+{"and":[{"or":[{"op":"gt","source":{"column":"","field":"ep"},"right":{"const":{"number":{"value":"2","unit":"mm"}}}},{}]}]}
